@@ -1,0 +1,4 @@
+/config.php
+*.sql
+/vendor/
+/assets/images/produits/*
